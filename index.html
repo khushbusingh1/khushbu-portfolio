@@ -3,105 +3,87 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Khushbu Singh | Data Analyst Portfolio</title>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <title>Khushbu Singh | Portfolio</title>
   <style>
-    body {
-      font-family: 'Roboto', sans-serif;
-      margin: 0;
-      padding: 0;
-      background-color: #f7f7f7;
-      color: #333;
-    }
-    header {
-      background-color: #2e3a59;
-      color: white;
-      padding: 2rem;
-      text-align: center;
-    }
-    nav a {
-      margin: 0 1rem;
-      color: white;
-      text-decoration: none;
-      font-weight: bold;
-    }
-    section {
-      padding: 2rem;
-      max-width: 900px;
-      margin: auto;
-    }
-    h2 {
-      color: #2e3a59;
-    }
-    .project {
-      margin-bottom: 1.5rem;
-      padding: 1rem;
-      border-left: 5px solid #2e3a59;
-      background: white;
-    }
-    footer {
-      text-align: center;
-      padding: 1rem;
-      background: #2e3a59;
-      color: white;
-    }
-    a.button {
-      background: #2e3a59;
-      color: white;
-      padding: 0.5rem 1rem;
-      text-decoration: none;
-      border-radius: 5px;
-    }
+    body { font-family: Arial, sans-serif; margin: 0; padding: 20px; background-color: #f4f4f4; color: #333; }
+    header, section { margin-bottom: 40px; }
+    h1, h2 { color: #2c3e50; }
+    .contact a { margin-right: 15px; text-decoration: none; color: #2980b9; }
+    .section-title { border-bottom: 2px solid #ccc; padding-bottom: 5px; margin-bottom: 20px; }
+    .project { margin-bottom: 20px; }
+    img.profile { width: 150px; border-radius: 10px; }
+    ul { padding-left: 20px; }
   </style>
 </head>
 <body>
+
   <header>
     <h1>Khushbu Singh</h1>
-    <p>Data Analyst | Business Intelligence | SQL | Power BI | Python</p>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </nav>
+    <p class="contact">
+      📧 <a href="mailto:k_singh21@u.pacific.edu">k_singh21@u.pacific.edu</a> | 📍 San Jose, CA | 📞 408-393-8628 <br>
+      <a href="https://www.linkedin.com/in/khushbu-sanjeev-singh/" target="_blank">LinkedIn</a> |
+      <a href="https://github.com/yourusername" target="_blank">GitHub</a>
+    </p>
   </header>
 
-  <section id="about">
-    <h2>About Me</h2>
+  <section>
+    <h2 class="section-title">Professional Summary</h2>
     <p>
-      I am a data analyst with a strong foundation in SQL, Python, Power BI, and Excel. I’ve worked with organizations like AAK-TeleScience Inc., Rebecca Everlene Trust Co., and Brickfield to build dashboards, automate reporting, and analyze large datasets to support data-driven decisions. With a Master's in Business Analytics from the University of the Pacific (GPA: 3.95), I bring a sharp analytical mindset and a passion for actionable insights.
+      Data Analyst skilled in SQL, Python, Power BI, Tableau, and Excel with experience in financial reporting,
+      product analytics, and dashboard development. Proven record in data transformation and delivering insights to support strategic decisions.
     </p>
   </section>
 
-  <section id="projects">
-    <h2>Selected Projects</h2>
+  <section>
+    <h2 class="section-title">Technical Skills</h2>
+    <ul>
+      <li><strong>Languages/Tools:</strong> SQL, Python, Excel, Power BI, Tableau, BigQuery, PostgreSQL</li>
+      <li><strong>Analytics:</strong> A/B Testing, Forecasting, Data Cleaning, Dashboarding</li>
+      <li><strong>Business:</strong> Financial Reporting, Product Analytics, Budgeting</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="section-title">Experience</h2>
+    <ul>
+      <li><strong>Data Analyst (Contract)</strong> – Rebecca Everlene Trust Co. | Remote | Jan 2024 – Present</li>
+      <li><strong>Business Analyst Intern</strong> – AAK-TeleScience Inc. | Remote | Aug 2023 – Dec 2023</li>
+      <li><strong>Data Analyst Intern</strong> – Brickfield | Remote | May 2023 – Aug 2023</li>
+      <li><strong>Assistant Professor</strong> – University Department | India | 2017 – 2022</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="section-title">Education</h2>
+    <ul>
+      <li><strong>M.S. in Business Analytics</strong> – University of the Pacific, CA (GPA: 3.95, Expected Aug 2024)</li>
+      <li><strong>B.Com in Business & Finance</strong> – Pune University, India (2014)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="section-title">Certifications & Projects</h2>
+    <ul>
+      <li>Accenture Data Analytics & Visualization Job Simulation (2024)</li>
+      <li>Tableau dashboards with BigQuery for retention analysis (Grad Project)</li>
+      <li>Google Data Analytics Certificate (In Progress)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="section-title">Featured Projects</h2>
     <div class="project">
-      <h3>Power BI Reporting for Business Units</h3>
-      <p>Developed 10+ Power BI dashboards to support 3 business units. Improved reporting turnaround by 25% through automation.</p>
-    </div>
-    <div class="project">
-      <h3>Budget Forecasting Analysis</h3>
-      <p>Analyzed $250K+ budget data to uncover $10K in savings; improved forecasting accuracy by 30% using Excel and SQL.</p>
-    </div>
-    <div class="project">
-      <h3>Grafana Dashboard Using BigQuery</h3>
-      <p>Created real-time dashboards with SQL on Google BigQuery; reduced manual tracking and accelerated strategic decisions by 20%.</p>
-    </div>
-    <div class="project">
-      <h3>Python Data Scraper</h3>
-      <p>Automated data collection from 100+ web pages using Python; reduced manual entry by 80%.</p>
+      <p><a href="https://github.com/yourusername/project1" target="_blank"><strong>Forecasting Retail Demand Using Python</strong></a></p>
+      <p><a href="https://github.com/yourusername/project2" target="_blank"><strong>Automated Reporting Dashboard in Power BI</strong></a></p>
+      <p><a href="https://github.com/yourusername/project3" target="_blank"><strong>Web Scraping & Data Cleaning with Python</strong></a></p>
     </div>
   </section>
 
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>Email: <a href="mailto:k_singh21@u.pacific.edu">k_singh21@u.pacific.edu</a></p>
-    <p>Location: San Jose, CA</p>
-    <p>LinkedIn: <a href="https://www.linkedin.com/in/khushbu-sanjeev-singh/" target="_blank">linkedin.com/in/khushbu-sanjeev-singh</a></p>
-    <p><a href="./resume.pdf" class="button">Download Resume</a></p>
+  <section>
+    <h2 class="section-title">Portfolio & Photo</h2>
+    <p><a href="https://yourusername.github.io/khushbu-portfolio" target="_blank">View My Portfolio Website</a></p>
+    <img src="https://yourimageurl.com/photo.jpg" alt="Khushbu Singh" class="profile" />
   </section>
 
-  <footer>
-    &copy; 2025 Khushbu Singh. All rights reserved.
-  </footer>
 </body>
 </html>

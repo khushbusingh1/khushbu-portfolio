@@ -1,107 +1,91 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Khushbu Singh | Data Analyst Portfolio</title>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-  <style>
-    body {
-      font-family: 'Roboto', sans-serif;
-      margin: 0;
-      padding: 0;
-      background-color: #f7f7f7;
-      color: #333;
-    }
-    header {
-      background-color: #2e3a59;
-      color: white;
-      padding: 2rem;
-      text-align: center;
-    }
-    nav a {
-      margin: 0 1rem;
-      color: white;
-      text-decoration: none;
-      font-weight: bold;
-    }
-    section {
-      padding: 2rem;
-      max-width: 900px;
-      margin: auto;
-    }
-    h2 {
-      color: #2e3a59;
-    }
-    .project {
-      margin-bottom: 1.5rem;
-      padding: 1rem;
-      border-left: 5px solid #2e3a59;
-      background: white;
-    }
-    footer {
-      text-align: center;
-      padding: 1rem;
-      background: #2e3a59;
-      color: white;
-    }
-    a.button {
-      background: #2e3a59;
-      color: white;
-      padding: 0.5rem 1rem;
-      text-decoration: none;
-      border-radius: 5px;
-    }
-  </style>
-</head>
-<body>
-  <header>
-    <h1>Khushbu Singh</h1>
-    <p>Data Analyst | Business Intelligence | SQL | Power BI | Python</p>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Khushbu Singh | Data Analyst Portfolio</title>
+    <meta
+      name="description"
+      content="Data Analyst specializing in SQL, Power BI, Python, and analytics. Explore projects, experience, and certifications."
+    />
+    <meta
+      name="keywords"
+      content="Khushbu Singh, Data Analyst, Power BI, SQL, Python, Business Intelligence, Portfolio"
+    />
+    <meta name="author" content="Khushbu Singh" />
+    <meta property="og:title" content="Khushbu Singh | Data Analyst Portfolio" />
+    <meta
+      property="og:description"
+      content="Explore projects, experience, and skills in data analytics."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://your-username.github.io/khushbu-portfolio/"
+    />
+    <meta property="og:image" content="assets/profile.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
 
-  <section id="about">
-    <h2>About Me</h2>
-    <p>
-      I am a data analyst with a strong foundation in SQL, Python, Power BI, and Excel. I’ve worked with organizations like AAK-TeleScience Inc., Rebecca Everlene Trust Co., and Brickfield to build dashboards, automate reporting, and analyze large datasets to support data-driven decisions. With a Master's in Business Analytics from the University of the Pacific (GPA: 3.95), I bring a sharp analytical mindset and a passion for actionable insights.
-    </p>
-  </section>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="assets/favicon.ico" />
+    <link rel="icon" type="image/png" href="assets/profile.jpg" />
+  </head>
+  <body>
+    <a class="skip-link" href="#about">Skip to content</a>
+    <header class="site-header" role="banner">
+      <div class="container nav">
+        <a href="#about" class="brand" aria-label="Go to top">KS</a>
+        <nav class="primary-nav" role="navigation" aria-label="Primary">
+          <button
+            id="navToggle"
+            class="nav-toggle"
+            aria-expanded="false"
+            aria-controls="navMenu"
+          >
+            <span class="bar"></span><span class="bar"></span
+            ><span class="bar"></span>
+            <span class="sr-only">Menu</span>
+          </button>
+          <ul id="navMenu">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">☾</button>
+      </div>
+    </header>
 
-  <section id="projects">
-    <h2>Selected Projects</h2>
-    <div class="project">
-      <h3>Power BI Reporting for Business Units</h3>
-      <p>Developed 10+ Power BI dashboards to support 3 business units. Improved reporting turnaround by 25% through automation.</p>
+    <div class="layout container">
+      <aside id="sidebar" class="sidebar"></aside>
+      <main id="app" class="content">
+        <section id="about" class="section"></section>
+        <section id="skills" class="section"></section>
+        <section id="experience" class="section"></section>
+        <section id="projects" class="section"></section>
+        <section id="education" class="section"></section>
+        <section id="certifications" class="section"></section>
+        <section id="contact" class="section"></section>
+      </main>
     </div>
-    <div class="project">
-      <h3>Budget Forecasting Analysis</h3>
-      <p>Analyzed $250K+ budget data to uncover $10K in savings; improved forecasting accuracy by 30% using Excel and SQL.</p>
-    </div>
-    <div class="project">
-      <h3>Grafana Dashboard Using BigQuery</h3>
-      <p>Created real-time dashboards with SQL on Google BigQuery; reduced manual tracking and accelerated strategic decisions by 20%.</p>
-    </div>
-    <div class="project">
-      <h3>Python Data Scraper</h3>
-      <p>Automated data collection from 100+ web pages using Python; reduced manual entry by 80%.</p>
-    </div>
-  </section>
 
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>Email: <a href="mailto:k_singh21@u.pacific.edu">k_singh21@u.pacific.edu</a></p>
-    <p>Location: San Jose, CA</p>
-    <p>LinkedIn: <a href="https://www.linkedin.com/in/khushbu-sanjeev-singh/" target="_blank">linkedin.com/in/khushbu-sanjeev-singh</a></p>
-    <p><a href="./resume.pdf" class="button">Download Resume</a></p>
-  </section>
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> Khushbu Singh. All rights reserved.</p>
+      </div>
+    </footer>
 
-  <footer>
-    &copy; 2025 Khushbu Singh. All rights reserved.
-  </footer>
-</body>
+    <script src="content.js"></script>
+    <script src="script.js"></script>
+  </body>
 </html>
